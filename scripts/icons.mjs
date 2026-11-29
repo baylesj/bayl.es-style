@@ -63,6 +63,17 @@ const FIELD = {
       [6.8, -7.8],
     ],
   },
+  // Vega and the lyre below it, as in js/galaxy.js.
+  dig: {
+    at: [27, 7],
+    cluster: [
+      [5.5, -1],
+      [1, 5.5],
+      [5, 6],
+      [1.5, 9.5],
+      [5.5, 10],
+    ],
+  },
 };
 const NIGHT = "#0a1f22";
 const DIM = "#b7cfce";

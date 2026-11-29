@@ -59,6 +59,24 @@
         [4.5, -4.5],
       ],
     },
+    // Vega, the bright star of Lyra: the lyre of Orpheus, whose music moved the stones, for the site that digs for
+    // music. It sits high across the core, to the left, opposite the Pleiades. Vega is lit; epsilon (the Double
+    // Double) above it, and the lyre's parallelogram below: zeta and delta, then Sheliak and Sulafat.
+    dig: {
+      at: [
+        [-0.68, 0.05, 0.25],
+        [-0.12, -0.3, 0.1],
+        [0.02, -0.3, 0.1],
+        [-0.25, -0.15, 0.08],
+      ],
+      cluster: [
+        [4, -3.5],
+        [2.5, 4],
+        [6.5, 4.5],
+        [1.5, 10],
+        [5.5, 10.5],
+      ],
+    },
   };
 
   function hash(str) {

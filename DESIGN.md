@@ -58,6 +58,7 @@ the editor-theme colors the sites already had, muted until nothing shouts.
 | climb.bayl.es   | green → amber            | Alcor                      | `jordan@eopsin:~/climb`        |
 | jordan.bayl.es  | pink → purple            | Alkaid                     | none; the name is in Geologica |
 | binder.bayl.es  | purple → amber           | a field star: the Pleiades | none                           |
+| dig.bayl.es     | teal → pink              | a field star: Vega         | none                           |
 
 The site's full hue marks the prompt path, labels, panel tints, the selection bracket and the primary
 button. Its **star** (`--star`) is the hue mixed 40% into starlight, the same in both themes: the lit
@@ -75,6 +76,9 @@ Its favicon is the night tile with the Dipper unlit and its own star in the open
 Give a field star some meaning. binder.bayl.es is the Pleiades, 昴 (Subaru) in Japanese, "gathered together": a
 cluster for the binder that gathers the cards, drawn as Alcyone lit with its sisters around it. It sits in the
 Delta Quadrant, across the core from us and to the right (the far right of the plane), lifted clear of the Dipper.
+dig.bayl.es (crater, which digs for music) is Vega, the bright star of Lyra: the lyre of Orpheus, whose music moved
+the stones. Vega is lit with the lyre's parallelogram hanging below it and epsilon, the Double Double, above; it sits
+high across the core, to the left, opposite the Pleiades.
 `js/galaxy.js` takes a list of places for a field star and uses the first that is clear of the panel and `.who`,
 since the thin header's shape changes with the width.
 

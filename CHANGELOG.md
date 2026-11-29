@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.4.0 (2026-11-28)
+
+- `[data-site="dig"]` (dig.bayl.es, crater): a field star, Vega, the bright star of Lyra. Teal into pink, with Vega's
+  blue-white star; the lyre's parallelogram hangs below it, epsilon (the Double Double) above.
+- `icons/dig.svg`.
+
 ## 2.3.0 (2026-11-26)
 
 Field stars: side projects get a star of their own in the galaxy instead of a place in the Dipper.

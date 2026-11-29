@@ -127,6 +127,18 @@
     --on-sig: light-dark(#fff, #0a1f22);
   }
 
+  /* dig.bayl.es (crater) is a field star: Vega, in Lyra, the lyre (DESIGN.md, "Field stars"). Teal for the dig
+     into the pink of a find, and Vega's own blue-white star. */
+  [data-site="dig"] {
+    --sig: var(--teal);
+    --sig2: var(--pink);
+    --sig-text: var(--teal);
+    --sig-fill: var(--teal-bright);
+    --sig2-fill: var(--pink);
+    --star: color-mix(in srgb, #6f9bff 40%, #eef3f5);
+    --on-sig: light-dark(#fff, #0a1f22);
+  }
+
   [data-site="audible"] {
     --sig: var(--amber);
     --sig2: var(--orange);
